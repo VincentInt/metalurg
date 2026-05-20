@@ -20,7 +20,7 @@ body {
     color: #0A275F;
 }
 
-/* ==================== Контейнер ==================== */
+
 .container {
     max-width: 1500px;
     width: 100%;
@@ -28,7 +28,7 @@ body {
     padding: 0 20px;
 }
 
-/* ==================== Хедер ==================== */
+
 .main-header {
     background: linear-gradient(335.97deg, #031F56 0.64%, #082B6E 95.19%);
     position: fixed;
@@ -76,7 +76,7 @@ body {
     border-radius: 4px;
 }
 
-/* ==================== Бургер-меню ==================== */
+
 #toggle-btn {
     display: none;
 }

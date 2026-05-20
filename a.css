@@ -1,4 +1,4 @@
-/* ==================== Сброс и базовые стили ==================== */
+
 * {
     margin: 0;
     padding: 0;
@@ -18,7 +18,7 @@ body {
     color: #0A275F;
 }
 
-/* ==================== Контейнер ==================== */
+
 .container {
     max-width: 1500px;
     width: 100%;
@@ -26,7 +26,7 @@ body {
     padding: 0 20px;
 }
 
-/* ==================== Хедер ==================== */
+
 .main-header {
     background: linear-gradient(335.97deg, #031F56 0.64%, #082B6E 95.19%);
     position: fixed;
@@ -74,7 +74,7 @@ body {
     border-radius: 4px;
 }
 
-/* ==================== Бургер-меню ==================== */
+
 #toggle-btn {
     display: none;
 }
@@ -114,7 +114,7 @@ label[for="toggle-btn"] span::after {
     top: 10px;
 }
 
-/* Бургер актив */
+
 #toggle-btn:checked+label span {
     background: transparent;
 }
@@ -127,7 +127,7 @@ label[for="toggle-btn"] span::after {
     transform: rotate(-45deg) translate(5px, -5px);
 }
 
-/* ==================== Новости ==================== */
+
 .news {
     background-image: url(img/bg-news.png);
     background-size: cover;
@@ -235,7 +235,7 @@ label[for="toggle-btn"] span::after {
     text-transform: uppercase;
 }
 
-/* ==================== Новости клуба ==================== */
+
 .container-club .club-blocks {
     display: grid;
     grid-template-columns: 2fr 1fr;
@@ -302,7 +302,7 @@ label[for="toggle-btn"] span::after {
     text-transform: uppercase;
 }
 
-/* ==================== Новости хоккея ==================== */
+
 .news-hockey {
     display: flex;
     gap: 20px;
@@ -335,7 +335,7 @@ label[for="toggle-btn"] span::after {
     color: #6274af;
 }
 
-/* ==================== Подвал ==================== */
+
 .footer {
   background-color: #13223F; 
   color: #ffffff;
@@ -522,7 +522,7 @@ label[for="toggle-btn"] span::after {
     color: #F4F5FB;
 }
 
-/* ==================== Адаптив ==================== */
+
 @media (max-width: 950px) {
     .listNav {
         display: none;
@@ -585,43 +585,42 @@ label[for="toggle-btn"] span::after {
 
 }
 
-/* ==================== Новости клуба: сетка ==================== */
+
 .container-club .club-blocks {
     display: grid;
-    grid-template-columns: 2fr 1fr; /* Большая колонка слева, маленькая справа */
+    grid-template-columns: 2fr 1fr; 
     grid-template-rows: repeat(2, auto);
     gap: 20px;
 }
 
-/* Левая большая карточка */
 .left-block {
-    grid-row: 1 / span 2; /* занимает две строки */
+    grid-row: 1 / span 2; 
     display: flex;
     flex-direction: column;
     gap: 20px;
 }
 
-/* Правая колонка с маленькими карточками */
+
 .right-block {
     display: flex;
     flex-direction: column;
     gap: 20px;
 }
 
-/* ==================== Адаптив ==================== */
+
 @media (max-width: 992px) {
     .container-club .club-blocks {
         display: flex;
-        flex-direction: column; /* все карточки вертикально */
+        flex-direction: column; 
         gap: 20px;
     }
 
     .left-block, .right-block {
-        grid-row: auto; /* сбрасываем grid */
-        flex: 1 1 100%; /* растягиваем на всю ширину */
+        grid-row: auto; 
+        flex: 1 1 100%; 
     }
 
     .card-club, .card-club2, .card-club-right {
-        width: 100%; /* каждая карточка во всю ширину */
+        width: 100%; 
     }
 }

@@ -1,4 +1,4 @@
-/* ==================== Сброс и базовые стили ==================== */
+
 * {
     margin: 0;
     padding: 0;
@@ -19,7 +19,7 @@ body {
     color: #0A275F;
 }
 
-/* ==================== Контейнер ==================== */
+
 .container {
     max-width: 1500px;
     width: 100%;
@@ -27,7 +27,7 @@ body {
     /* padding: 0 20px; */
 }
 
-/* ==================== Хедер ==================== */
+
 .main-header {
     background: linear-gradient(335.97deg, #031F56 0.64%, #082B6E 95.19%);
     position: fixed;
@@ -76,7 +76,7 @@ body {
     border-radius: 4px;
 }
 
-/* ==================== Бургер-меню ==================== */
+
 #toggle-btn {
     display: none;
 }
@@ -116,7 +116,7 @@ label[for="toggle-btn"] span::after {
     top: 10px;
 }
 
-/* Бургер актив */
+
 #toggle-btn:checked+label span {
     background: transparent;
 }
@@ -286,7 +286,7 @@ main {
 
 
 
-/* ==================== Подвал ==================== */
+
 .footer {
     background-color: #13223F;
     color: #ffffff;
